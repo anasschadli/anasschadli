@@ -10,7 +10,9 @@ final-year computer engineering student, passionate about exploring the realms o
 ![Python](https://skillicons.dev/icons?i=py)
 ![JavaScript](https://skillicons.dev/icons?i=js)
 ![TypeScript](https://skillicons.dev/icons?i=ts)
+![Spring](https://skillicons.dev/icons?i=spring&theme=light)
+![react](https://skillicons.dev/icons?i=react)
 
 ### Connect with me:
 
-[![linkedin](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/anasschadli/)
+[![linkedin](https://skillicons.dev/icons?i=linkedin&theme=light)](https://www.linkedin.com/in/anasschadli/)
