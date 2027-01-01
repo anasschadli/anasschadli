@@ -6,10 +6,10 @@ final-year computer engineering student, passionate about exploring the realms o
 
 ### Skills:
 
-[![Java](https://skillicons.dev/icons?i=java&theme=light)]
-[![Python](https://skillicons.dev/icons?i=py)]
-[![JavaScript](https://skillicons.dev/icons?i=js)]
-[![TypeScript](https://skillicons.dev/icons?i=ts)]
+![Java](https://skillicons.dev/icons?i=java&theme=light)
+![Python](https://skillicons.dev/icons?i=py)
+![JavaScript](https://skillicons.dev/icons?i=js)
+![TypeScript](https://skillicons.dev/icons?i=ts)
 
 ### Connect with me:
 
